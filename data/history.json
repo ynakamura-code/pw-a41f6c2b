@@ -3,6 +3,95 @@
   "source": "chrome_ext",
   "label": "Chrome拡張機能のバージョン・説明",
   "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "4.1 ( 542 件の評価",
+   "542 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "4.1 ( 543 件の評価",
+   "543 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "sellersprite",
+  "platform_name": "セラースプライト",
+  "checked_at": "2026-11-30 10:12"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "3.5 ( 5211 件の評価",
+   "5211 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "3.5 ( 5208 件の評価",
+   "5208 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-11-30 10:12"
+ },
+ {
+  "source": "legal",
+  "label": "規約・ポリシー一覧（グローバル）",
+  "kind": "text",
+  "url": "https://www.worldfirst.com/global/legal/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [],
+  "removed": [
+   "Sign up to our newsletter"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "worldfirst",
+  "platform_name": "WorldFirst（ワールドファースト）",
+  "checked_at": "2026-11-30 10:12"
+ },
+ {
+  "source": "app_ios",
+  "label": "Payoneerアプリの更新",
+  "kind": "appstore",
+  "url": "https://apps.apple.com/us/app/payoneer-business-payments/id663338402?uo=4",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "バージョン 8.7.10 → 8.8.0",
+   "更新内容: In this update, we fixed bugs and made general performance improvements. More to come soon!"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "現在 8.8.0（2026-11-28 公開）",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "payoneer",
+  "platform_name": "Payoneer（ペイオニア）",
+  "checked_at": "2026-11-30 10:12"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
   "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
   "notify": true,
   "changed": true,
