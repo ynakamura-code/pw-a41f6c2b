@@ -3,6 +3,244 @@
   "source": "chrome_ext",
   "label": "Chrome拡張機能のバージョン・説明",
   "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "3.5 ( 5214 件の評価",
+   "5214 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。",
+   "2026年11月15日",
+   "The Amazon ASIN Checker",
+   "4.0",
+   "平均評価: 4 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "Are You eligible to sell a particular product on Amazon? Our ASIN Checker will help you make the best business decision.",
+   "Seller Assistant: FBA料金シミュレーター & せどり リサーチツール",
+   "4.5",
+   "平均評価: 4.5 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "FBA・FBM対応の利益計算ツール。ROI、販売数予測、出品制限、知的財産アラート、Keepaグラフを全商品ページに表示するAmazon 拡張機能です"
+  ],
+  "removed": [
+   "3.5 ( 5211 件の評価",
+   "5211 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。",
+   "2026年11月16日",
+   "Seller Assistant: FBA料金シミュレーター & せどり リサーチツール",
+   "4.5",
+   "平均評価: 4.5 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "FBA・FBM対応の利益計算ツール。ROI、販売数予測、出品制限、知的財産アラート、Keepaグラフを全商品ページに表示するAmazon 拡張機能です",
+   "Seller Assistant: FBA料金シミュレーター & せどり リサーチツール",
+   "4.5",
+   "平均評価: 4.5 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "FBA・FBM対応の利益計算ツール。ROI、販売数予測、出品制限、知的財産アラート、Keepaグラフを全商品ページに表示するAmazon 拡張機能です"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "marketplace",
+  "label": "出店案内（マーケットプレイス）",
+  "kind": "text",
+  "url": "https://marketplace.coupang.com/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "비지니스 인사이트",
+   "판매 기회부터 전략까지 뾰족하게",
+   "비지니스 인사이트",
+   "판매 기회부터 전략까지 뾰족하게"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "coupang",
+  "platform_name": "Coupang（クーパン）",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "faq",
+  "label": "出店・手数料のよくある質問",
+  "kind": "text",
+  "url": "https://marketplace.coupang.com/faq",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "비지니스 인사이트",
+   "판매 기회부터 전략까지 뾰족하게",
+   "비지니스 인사이트",
+   "판매 기회부터 전략까지 뾰족하게"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "coupang",
+  "platform_name": "Coupang（クーパン）",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "rule_ps",
+  "label": "パーソナルショッパー（出品者）規約",
+  "kind": "text",
+  "url": "https://www.buyma.com/contents/rule/rule_ps.html",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "シュプリーム×ノースフェイス 最新コラボ",
+   "セール対象 ストーンアイランド スウェット",
+   "ハイブランド 靴下 ギフトおすすめ",
+   "有効期限：2026年12月31日(木)終日まで",
+   "有効期限：2026年12月31日(木)終日まで"
+  ],
+  "removed": [
+   "アウトレット商品 お買い得",
+   "手袋 すぐに届く",
+   "タトラスダウン セール対象",
+   "有効期限：2026年11月30日(月)終日まで",
+   "有効期限：2026年11月30日(月)終日まで"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "buyma",
+  "platform_name": "BUYMA",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "rule",
+  "label": "利用規約",
+  "kind": "text",
+  "url": "https://www.buyma.com/contents/rule/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "シュプリーム×ノースフェイス 最新コラボ",
+   "セール対象 ストーンアイランド スウェット",
+   "ハイブランド 靴下 ギフトおすすめ",
+   "有効期限：2026年12月31日(木)終日まで",
+   "有効期限：2026年12月31日(木)終日まで"
+  ],
+  "removed": [
+   "アウトレット商品 お買い得",
+   "手袋 すぐに届く",
+   "タトラスダウン セール対象",
+   "有効期限：2026年11月30日(月)終日まで",
+   "有効期限：2026年11月30日(月)終日まで"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "buyma",
+  "platform_name": "BUYMA",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "ship_rakuraku",
+  "label": "らくらくメルカリ便の利用方法",
+  "kind": "text",
+  "url": "https://help.jp.mercari.com/guide/articles/123/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "※らくらくメルカリ便の取引では、配送状況に応じて、発送通知が自動で反映される場合があります"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "mercari",
+  "platform_name": "メルカリ",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "flow_after_sold",
+  "label": "商品が売れた後の流れ",
+  "kind": "text",
+  "url": "https://help.jp.mercari.com/guide/articles/63/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "※2026年11月30日から、らくらくメルカリ便の取引で発送通知を忘れた場合に、配送会社からの報告をもとに自動で発送通知を反映する機能を順次追加します。機能追加後も、商品発送後は必ず取引画面で発送通知をタップしてください"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "mercari",
+  "platform_name": "メルカリ",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "app_ios",
+  "label": "iOSアプリの更新",
+  "kind": "appstore",
+  "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AA%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AF%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%AA-%E3%83%A1%E3%83%AB%E3%83%9A%E3%82%A4%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%9B%E6%B1%BA%E6%B8%88%E3%81%A7%E3%82%82%E3%81%A3%E3%81%A8%E3%81%8A%E5%BE%97/id667861049?uo=4",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "バージョン 5.231.0 → 5.232.0",
+   "更新内容: 一部不具合の修正とパフォーマンスの改善を行いました。最新バージョンへのアップデートをお願いします。"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "現在 5.232.0（2026-11-30 公開）",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "mercari",
+  "platform_name": "メルカリ",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "news",
+  "label": "公式お知らせ（メルカリびより）",
+  "kind": "news",
+  "url": "https://jp-news.mercari.com/info",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [],
+  "removed": [],
+  "items": [
+   {
+    "title": "暗号資産ってそもそも何？円やポイントとの違いをやさしく解説！",
+    "url": "https://jp-news.mercari.com/info/56205",
+    "date": "2026-11-30",
+    "cat": "使い方・解説"
+   }
+  ],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "mercari",
+  "platform_name": "メルカリ",
+  "checked_at": "2026-12-01 17:53"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
   "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
   "notify": true,
   "changed": true,
@@ -12579,30 +12817,5 @@
   "platform": "mercari",
   "platform_name": "メルカリ",
   "checked_at": "2026-09-02 09:30"
- },
- {
-  "source": "news",
-  "label": "公式お知らせ（メルカリびより）",
-  "kind": "news",
-  "url": "https://jp-news.mercari.com/info",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [],
-  "removed": [],
-  "items": [
-   {
-    "title": "【重要】連携口座取引説明書（コインチェック）改定のお知らせ",
-    "url": "https://jp-news.mercari.com/info/55131",
-    "date": "2026-08-31",
-    "cat": "大切なお知らせ"
-   }
-  ],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "mercari",
-  "platform_name": "メルカリ",
-  "checked_at": "2026-09-01 09:30"
  }
 ]
