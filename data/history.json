@@ -3,6 +3,77 @@
   "source": "chrome_ext",
   "label": "Chrome拡張機能のバージョン・説明",
   "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "4.2 ( 543 件の評価",
+   "5 点満点で 4.2",
+   "543 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "4.1 ( 542 件の評価",
+   "5 点満点で 4.1",
+   "542 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "sellersprite",
+  "platform_name": "セラースプライト",
+  "checked_at": "2026-12-02 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "3.5 ( 5217 件の評価",
+   "5217 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "3.5 ( 5214 件の評価",
+   "5214 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-02 09:30"
+ },
+ {
+  "source": "app_ios",
+  "label": "PayPalアプリの更新",
+  "kind": "appstore",
+  "url": "https://apps.apple.com/jp/app/paypal/id283646709?uo=4",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "バージョン 10.11.1 → 10.11.2",
+   "更新内容: ホーム画面から、お客さまのポイントにアクセスできるようになりました。   \n今すぐ購入して、お支払いは後で。 PayPalでは、米国のお客さま向けに短期定期請求サービスのご提供を開始しました。\nPayPalでは、ご購入を行わなくても本人確認ができるセキュリティレイヤーを追加しました。\nお支払いをシンプルに。お気に入りのポイントカードをPayPalに追加すると、お支払いをさらにスピーディーにご利用いただけます。"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "現在 10.11.2（2026-12-01 公開）",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "paypal",
+  "platform_name": "PayPal（ペイパル）",
+  "checked_at": "2026-12-02 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
   "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
   "notify": true,
   "changed": true,
@@ -12796,26 +12867,5 @@
   "platform": "mercari",
   "platform_name": "メルカリ",
   "checked_at": "2026-09-04 09:30"
- },
- {
-  "source": "app_ios",
-  "label": "iOSアプリの更新",
-  "kind": "appstore",
-  "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%83%AA%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AF%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%AA-%E3%83%A1%E3%83%AB%E3%83%9A%E3%82%A4%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%9B%E6%B1%BA%E6%B8%88%E3%81%A7%E3%82%82%E3%81%A3%E3%81%A8%E3%81%8A%E5%BE%97/id667861049?uo=4",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "バージョン 5.218.0 → 5.219.0",
-   "更新内容: 一部不具合の修正とパフォーマンスの改善を行いました。最新バージョンへのアップデートをお願いします。"
-  ],
-  "removed": [],
-  "items": [],
-  "note": "現在 5.219.0（2026-08-31 公開）",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "mercari",
-  "platform_name": "メルカリ",
-  "checked_at": "2026-09-02 09:30"
  }
 ]
