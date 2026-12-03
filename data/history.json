@@ -3,6 +3,65 @@
   "source": "chrome_ext",
   "label": "Chrome拡張機能のバージョン・説明",
   "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "3.5 ( 5220 件の評価",
+   "5220 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "3.5 ( 5217 件の評価",
+   "5217 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-03 09:30"
+ },
+ {
+  "source": "notice_function",
+  "label": "機能追加・変更のお知らせ",
+  "kind": "text",
+  "url": "https://auctions.yahoo.co.jp/topic/notice/function/",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "2026/12/02",
+   "機能追加/変更",
+   "[Yahoo!オークションアプリ] 出品時の自動再出品回数の初期値変更について",
+   "2026/12/02",
+   "機能追加/変更",
+   "取引情報の入力画面（送料が確定していない場合等）の画面、機能の一部変更について",
+   "機能追加/変更（298）",
+   "その他（424）",
+   "[Yahoo!オークションアプリ] 出品時の自動再出品回数の初期値変更について",
+   "取引情報の入力画面（送料が確定していない場合等）の画面、機能の一部変更について",
+   "2026年12月（3）"
+  ],
+  "removed": [
+   "機能追加/変更（296）",
+   "その他（423）",
+   "【再掲】取引ナビの画面、機能の一部変更について",
+   "検索結果ページのデザインが変更になります"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "yahuoku",
+  "platform_name": "ヤフオク!",
+  "checked_at": "2026-12-03 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
   "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
   "notify": true,
   "changed": true,
