@@ -1,5 +1,69 @@
 [
  {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "3.6",
+   "5225 件の評価",
+   "2026年 最新の更新",
+   "拡張機能 ショッピング 共有",
+   "2026年11月15日",
+   "keyboard_arrow_left",
+   "AMZScoutによる無料アマゾンFBA計算機",
+   "3.9",
+   "平均評価: 3.9 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "FBA計算機は、アマゾンの手数料、販売マージン、収益、製品の純利益を表示します。無料でご使用してください。",
+   "AZInsight Amazon & Walmart Product Analytics Tool",
+   "4.7",
+   "平均評価: 4.7 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "AZInsight - the ultimate Amazon and Walmart Product Research tool, allowing sellers to stay on top of the game by analyzing deals",
+   "SellerAmp SAS - Amazon FBA Analysis Tool",
+   "4.3",
+   "平均評価: 4.3 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "Analyze products to sell on Amazon via Online Arbitrage. Includes Keepa charts, FBA profit calculator, stock levels and more",
+   "Online Seller Addon",
+   "3.3",
+   "平均評価: 3.3 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "Free stock counter for Amazon sellers with unlimited daily product checks. This extension will show the inventory counts for the…",
+   "RevSeller",
+   "5.0",
+   "平均評価: 5.0 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "Product research tool for third-party Amazon sellers that estimates FBA fees, margin, ROI, and details about Variations.",
+   "IP Alert",
+   "3.8",
+   "平均評価: 3.8 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。",
+   "IP Alert warns users of potential IP claims on Amazon Product Detail Pages.",
+   "キーゾンv3",
+   "4.0",
+   "平均評価: 4 つ星（5 つ星が最高）",
+   "結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "3.6 ( 5225 件の評価",
+   ")",
+   "共有",
+   "2026年11月16日"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-06 09:30"
+ },
+ {
   "source": "extension",
   "label": "拡張機能の仕様・できること（公式説明）",
   "kind": "text",
@@ -12909,27 +12973,5 @@
   "platform": "keepa",
   "platform_name": "Keepa",
   "checked_at": "2026-09-07 09:48"
- },
- {
-  "source": "chrome_ext",
-  "label": "Chrome拡張機能のバージョン・説明",
-  "kind": "text",
-  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "2026年8月22日"
-  ],
-  "removed": [
-   "2026年8月23日"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "keepa",
-  "platform_name": "Keepa",
-  "checked_at": "2026-09-06 09:48"
  }
 ]
