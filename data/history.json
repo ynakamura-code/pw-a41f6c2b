@@ -8,6 +8,121 @@
   "changed": true,
   "first_run": false,
   "added": [
+   "4.2 ( 545 件の評価",
+   "545 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "4.2 ( 544 件の評価",
+   "544 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "sellersprite",
+  "platform_name": "セラースプライト",
+  "checked_at": "2026-12-10 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "5233 件の評価",
+   "5233 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "5229 件の評価",
+   "5229 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-10 09:30"
+ },
+ {
+  "source": "app_seller_ios",
+  "label": "스마트스토어센터アプリの更新",
+  "kind": "appstore",
+  "url": "https://apps.apple.com/kr/app/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%86%A0%EC%96%B4%EC%84%BC%ED%84%B0/id1527200611?uo=4",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "バージョン 10.1.0 → 10.1.1",
+   "更新内容: [v10.1.1 주요 업데이트 내용]\n- 하단 메뉴에 '내 스토어' 탭 추가"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "現在 10.1.1（2026-12-09 公開）",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "smartstore",
+  "platform_name": "スマートストア（NAVER）",
+  "checked_at": "2026-12-10 09:30"
+ },
+ {
+  "source": "app_ios",
+  "label": "BUYMAアプリの更新",
+  "kind": "appstore",
+  "url": "https://apps.apple.com/jp/app/buyma-%E3%83%90%E3%82%A4%E3%83%9E-%E6%B5%B7%E5%A4%96%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89-%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E9%80%9A%E8%B2%A9%E3%82%A2%E3%83%97%E3%83%AA/id824042539?uo=4",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "バージョン 3.104.1 → 3.104.2",
+   "更新内容: アプリを快適にご利用いただくための改修を行いました。\n\nお取引での不明点やアプリの不具合があった際は、マイページの「カスタマーサポートへお問い合わせ」からご連絡いただけますと幸いです。引き続き、BUYMAアプリをよろしくお願いいたします。"
+  ],
+  "removed": [],
+  "items": [],
+  "note": "現在 3.104.2（2026-12-09 公開）",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "buyma",
+  "platform_name": "BUYMA",
+  "checked_at": "2026-12-10 09:30"
+ },
+ {
+  "source": "news",
+  "label": "公式お知らせ（メルカリびより）",
+  "kind": "news",
+  "url": "https://jp-news.mercari.com/info",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [],
+  "removed": [],
+  "items": [
+   {
+    "title": "【メルカリNFT】現物カードの配送（現物償還）の年末年始スケジュールについて",
+    "url": "https://jp-news.mercari.com/info/56151",
+    "date": "2026-12-09",
+    "cat": "大切なお知らせ"
+   }
+  ],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "mercari",
+  "platform_name": "メルカリ",
+  "checked_at": "2026-12-10 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
    "追加した拡張機能とテーマ",
    "デザイン",
    "デベロッパー ダッシュボード",
@@ -13006,135 +13121,5 @@
   "platform": "ebay",
   "platform_name": "eBay",
   "checked_at": "2026-09-11 09:45"
- },
- {
-  "source": "chrome_ext",
-  "label": "Chrome拡張機能のバージョン・説明",
-  "kind": "text",
-  "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "4.4 ( 531 件の評価",
-   "531 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
-  ],
-  "removed": [
-   "4.4 ( 530 件の評価",
-   "530 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "sellersprite",
-  "platform_name": "セラースプライト",
-  "checked_at": "2026-09-10 09:46"
- },
- {
-  "source": "chrome_ext",
-  "label": "Chrome拡張機能のバージョン・説明",
-  "kind": "text",
-  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "4.7 ( 5125 件の評価",
-   "5125 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。",
-   "2026年8月23日"
-  ],
-  "removed": [
-   "4.7 ( 5124 件の評価",
-   "5124 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。",
-   "2026年8月22日"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "keepa",
-  "platform_name": "Keepa",
-  "checked_at": "2026-09-10 09:46"
- },
- {
-  "source": "help",
-  "label": "販売者ヘルプセンター（目次の変更＝機能変更の目印）",
-  "kind": "text",
-  "url": "https://help.sell.smartstore.naver.com/index.help",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "타겟 세그먼트 생성/관리",
-   "마케팅메시지 등록",
-   "마케팅메시지 조회",
-   "시스템",
-   "스마트스토어 시스템 작업 안내 (9/10 새벽3~5:30)",
-   "2026.09.09",
-   "위해정보",
-   "[제조사 Optimum Nutrition, Inc.의 Optimum Nutrition BCAA Boost Grape Burst Flavor 기타 영양보충제 일부 제품 리콜 사항]",
-   "2026.09.09",
-   "위해정보",
-   "[제조사 Nutricost의 nutricost Super Antioxidants 기타 영양보충제 일부 제품 리콜 사항]",
-   "2026.09.09",
-   "위해정보",
-   "[제조사 ALFASIGMA의 CEREFOLIN BRAIN WELLNESS 기타 영양보충제 일부 제품 리콜 사항]",
-   "2026.09.09"
-  ],
-  "removed": [
-   "마케팅 보내기",
-   "마케팅 이력",
-   "마케팅 통계",
-   "AI 마케팅 효과분석",
-   "위해정보",
-   "[BioloMix 브랜드 BioloMix Bread Maker 가정용 제빵기 일부 제품 리콜 사항]",
-   "2026.09.07",
-   "일반",
-   "PC메인 쇼핑블록(핫아이템,포커스템,브랜드샵) 보장형 광고 종료 및 ADVoost 쇼핑 및 쇼핑검색광고 성과형 전환 사전 안내",
-   "2026.09.04",
-   "D-커머스",
-   "[모집] 스마트스토어 판매자를 위한 실전 교육",
-   "2026.09.04",
-   "일반",
-   "통합검색 쇼핑영역 및 쇼핑검색 내 상품 노출 위치 및 개수 최적화 실적용 안내 (지면 확대)",
-   "2026.09.03"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "smartstore",
-  "platform_name": "スマートストア（NAVER）",
-  "checked_at": "2026-09-10 09:46"
- },
- {
-  "source": "agreement",
-  "label": "利用規約（User Agreement）",
-  "kind": "text",
-  "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "We're sorry, we couldn't find any results that match your search. Please try again.",
-   "To help you find what you’re looking for:",
-   "Try different search terms",
-   "Use more general search terms",
-   "Make sure all words are spelled correctly",
-   "Browse Help Articles"
-  ],
-  "removed": [
-   "Suggested queries",
-   "Suggested queries",
-   "The more details you provide, the better i can understand and assist you,"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "ebay",
-  "platform_name": "eBay",
-  "checked_at": "2026-09-10 09:46"
  }
 ]
