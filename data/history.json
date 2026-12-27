@@ -3,6 +3,30 @@
   "source": "chrome_ext",
   "label": "Chrome拡張機能のバージョン・説明",
   "kind": "text",
+  "url": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+  "notify": true,
+  "changed": true,
+  "first_run": false,
+  "added": [
+   "5266 件の評価",
+   "5266 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "removed": [
+   "5262 件の評価",
+   "5262 件の評価 結果とレビューについて、詳しくはこちらをご覧ください。"
+  ],
+  "items": [],
+  "note": "",
+  "shot_now": "",
+  "shot_prev": "",
+  "platform": "keepa",
+  "platform_name": "Keepa",
+  "checked_at": "2026-12-27 09:30"
+ },
+ {
+  "source": "chrome_ext",
+  "label": "Chrome拡張機能のバージョン・説明",
+  "kind": "text",
   "url": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
   "notify": true,
   "changed": true,
@@ -12143,49 +12167,5 @@
   "platform": "mercari",
   "platform_name": "メルカリ",
   "checked_at": "2026-09-28 17:47"
- },
- {
-  "source": "rule_ps",
-  "label": "パーソナルショッパー（出品者）規約",
-  "kind": "text",
-  "url": "https://www.buyma.com/contents/rule/rule_ps.html",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "Bugaboo Stella McCartney"
-  ],
-  "removed": [
-   "Nunaピンクのベビーグッズ"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "buyma",
-  "platform_name": "BUYMA",
-  "checked_at": "2026-09-27 14:25"
- },
- {
-  "source": "rule",
-  "label": "利用規約",
-  "kind": "text",
-  "url": "https://www.buyma.com/contents/rule/",
-  "notify": true,
-  "changed": true,
-  "first_run": false,
-  "added": [
-   "Bugaboo Stella McCartney"
-  ],
-  "removed": [
-   "Nunaピンクのベビーグッズ"
-  ],
-  "items": [],
-  "note": "",
-  "shot_now": "",
-  "shot_prev": "",
-  "platform": "buyma",
-  "platform_name": "BUYMA",
-  "checked_at": "2026-09-27 14:25"
  }
 ]
